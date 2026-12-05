@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 19:31 JST（公式スケジュール部分確認）",
+  "updatedAt": "2026-12-05 11:46 JST（公式スケジュール部分確認）",
   "economicEvents": [
     {
       "date": "2026-10-27",
@@ -12,18 +12,6 @@
       "status": "公式予定",
       "sourceName": "日本銀行 公表予定",
       "sourceUrl": "https://www.boj.or.jp/about/calendar/"
-    },
-    {
-      "date": "2026-12-04",
-      "timeJst": "22:30",
-      "market": "米国",
-      "name": "米国雇用統計",
-      "detail": "Nonfarm Payrolls (Employment Situation)。対象期間：November 2026。第三者カレンダー経由の取得。発表日変更時は提供元の更新に依存。",
-      "importance": "最重要",
-      "confirmed": true,
-      "status": "公式日程",
-      "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-04&to=2027-03-04"
     },
     {
       "date": "2026-12-08",
@@ -59,7 +47,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-04&to=2027-03-04"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-05&to=2027-03-05"
     },
     {
       "date": "2026-12-15",
@@ -71,7 +59,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-04&to=2027-03-04"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-05&to=2027-03-05"
     },
     {
       "date": "2026-12-18",
@@ -95,7 +83,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-04&to=2027-03-04"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-05&to=2027-03-05"
     },
     {
       "date": "2027-01-13",
@@ -107,7 +95,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-04&to=2027-03-04"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-05&to=2027-03-05"
     },
     {
       "date": "2027-01-14",
@@ -119,7 +107,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-04&to=2027-03-04"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-05&to=2027-03-05"
     },
     {
       "date": "2027-01-22",
@@ -167,7 +155,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-04&to=2027-03-04"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-05&to=2027-03-05"
     },
     {
       "date": "2027-02-11",
@@ -179,7 +167,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-04&to=2027-03-04"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-05&to=2027-03-05"
     },
     {
       "date": "2027-02-12",
@@ -191,7 +179,19 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-04&to=2027-03-04"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-05&to=2027-03-05"
+    },
+    {
+      "date": "2027-03-05",
+      "timeJst": "22:30",
+      "market": "米国",
+      "name": "米国雇用統計",
+      "detail": "Nonfarm Payrolls (Employment Situation)。対象期間：February 2027。第三者カレンダー経由の取得。発表日変更時は提供元の更新に依存。",
+      "importance": "最重要",
+      "confirmed": true,
+      "status": "公式日程",
+      "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-05&to=2027-03-05"
     }
   ],
   "earnings": [
@@ -868,5 +868,5 @@
       "sourceUrl": "https://investor.visa.com/"
     }
   ],
-  "earningsUpdatedAt": "2026-12-04 19:34 JST"
+  "earningsUpdatedAt": "2026-12-05 11:49 JST"
 }
