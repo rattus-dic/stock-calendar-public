@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 19:46 JST（公式スケジュール部分確認）",
+  "updatedAt": "2026-12-12 19:53 JST（公式スケジュール部分確認）",
   "economicEvents": [
     {
       "date": "2026-10-27",
@@ -23,7 +23,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-11&to=2027-03-11"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-12&to=2027-03-12"
     },
     {
       "date": "2026-12-18",
@@ -47,7 +47,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-11&to=2027-03-11"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-12&to=2027-03-12"
     },
     {
       "date": "2027-01-13",
@@ -59,7 +59,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-11&to=2027-03-11"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-12&to=2027-03-12"
     },
     {
       "date": "2027-01-14",
@@ -71,7 +71,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-11&to=2027-03-11"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-12&to=2027-03-12"
     },
     {
       "date": "2027-01-22",
@@ -119,7 +119,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-11&to=2027-03-11"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-12&to=2027-03-12"
     },
     {
       "date": "2027-02-11",
@@ -131,7 +131,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-11&to=2027-03-11"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-12&to=2027-03-12"
     },
     {
       "date": "2027-02-12",
@@ -143,7 +143,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-11&to=2027-03-11"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-12&to=2027-03-12"
     },
     {
       "date": "2027-03-05",
@@ -155,7 +155,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-11&to=2027-03-11"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-12&to=2027-03-12"
     },
     {
       "date": "2027-03-10",
@@ -167,7 +167,19 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-11&to=2027-03-11"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-12&to=2027-03-12"
+    },
+    {
+      "date": "2027-03-12",
+      "timeJst": "22:30",
+      "market": "米国",
+      "name": "米国PPI（生産者物価指数）",
+      "detail": "PPI (Producer Price Index)。対象期間：February 2027。第三者カレンダー経由の取得。発表日変更時は提供元の更新に依存。",
+      "importance": "最重要",
+      "confirmed": true,
+      "status": "公式日程",
+      "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-12&to=2027-03-12"
     }
   ],
   "earnings": [
@@ -230,18 +242,6 @@
       "status": "予定日取得済み",
       "sourceName": "松井証券 決算発表スケジュール",
       "sourceUrl": "https://finance.matsui.co.jp/find-by-schedule/ajax_calendar_data?date=2026-10-30&page=2&per_page=20"
-    },
-    {
-      "date": "2026-11-02",
-      "timeJst": "米国市場引け後",
-      "market": "米国",
-      "name": "Apple（AAPL）",
-      "ticker": "AAPL",
-      "detail": "Nasdaqの決算カレンダー掲載情報。セッション区分は正確な発表時刻ではありません。",
-      "confirmed": true,
-      "status": "予定日取得済み",
-      "sourceName": "Nasdaq Earnings Calendar",
-      "sourceUrl": "https://api.nasdaq.com/api/calendar/earnings?date=2026-11-02"
     },
     {
       "date": "2026-11-04",
@@ -493,7 +493,7 @@
       "confirmed": true,
       "status": "予定日取得済み",
       "sourceName": "トレーダーズ・ウェブ 決算発表スケジュール",
-      "sourceUrl": "https://www.traders.co.jp/market_jp/earnings_calendar/all/all/2"
+      "sourceUrl": "https://www.traders.co.jp/market_jp/earnings_calendar/all/all/1"
     },
     {
       "date": "2027-01-14",
@@ -638,6 +638,54 @@
       "status": "予定日取得済み",
       "sourceName": "Nasdaq Earnings Calendar",
       "sourceUrl": "https://api.nasdaq.com/api/calendar/earnings?date=2027-02-03"
+    },
+    {
+      "date": "2027-02-04",
+      "timeJst": "時刻未定",
+      "market": "米国",
+      "name": "Amazon（AMZN）",
+      "ticker": "AMZN",
+      "detail": "Nasdaqの決算カレンダー掲載情報。セッション区分は正確な発表時刻ではありません。",
+      "confirmed": true,
+      "status": "予定日取得済み",
+      "sourceName": "Nasdaq Earnings Calendar",
+      "sourceUrl": "https://api.nasdaq.com/api/calendar/earnings?date=2027-02-04"
+    },
+    {
+      "date": "2027-02-04",
+      "timeJst": "時刻未定",
+      "market": "米国",
+      "name": "Apple（AAPL）",
+      "ticker": "AAPL",
+      "detail": "Nasdaqの決算カレンダー掲載情報。セッション区分は正確な発表時刻ではありません。",
+      "confirmed": true,
+      "status": "予定日取得済み",
+      "sourceName": "Nasdaq Earnings Calendar",
+      "sourceUrl": "https://api.nasdaq.com/api/calendar/earnings?date=2027-02-04"
+    },
+    {
+      "date": "2027-02-04",
+      "timeJst": "時刻未定",
+      "market": "米国",
+      "name": "Caterpillar（CAT）",
+      "ticker": "CAT",
+      "detail": "Nasdaqの決算カレンダー掲載情報。セッション区分は正確な発表時刻ではありません。",
+      "confirmed": true,
+      "status": "予定日取得済み",
+      "sourceName": "Nasdaq Earnings Calendar",
+      "sourceUrl": "https://api.nasdaq.com/api/calendar/earnings?date=2027-02-04"
+    },
+    {
+      "date": "2027-02-04",
+      "timeJst": "時刻未定",
+      "market": "米国",
+      "name": "Visa（V）",
+      "ticker": "V",
+      "detail": "Nasdaqの決算カレンダー掲載情報。セッション区分は正確な発表時刻ではありません。",
+      "confirmed": true,
+      "status": "予定日取得済み",
+      "sourceName": "Nasdaq Earnings Calendar",
+      "sourceUrl": "https://api.nasdaq.com/api/calendar/earnings?date=2027-02-04"
     },
     {
       "date": null,
@@ -892,5 +940,5 @@
       "sourceUrl": "https://investor.visa.com/"
     }
   ],
-  "earningsUpdatedAt": "2026-12-11 19:50 JST"
+  "earningsUpdatedAt": "2026-12-12 20:07 JST"
 }
