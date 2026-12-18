@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 10:42 JST（公式スケジュール部分確認）",
+  "updatedAt": "2026-12-18 09:12 JST（公式スケジュール部分確認）",
   "economicEvents": [
     {
       "date": "2026-10-27",
@@ -35,7 +35,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-17&to=2027-03-17"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-18&to=2027-03-18"
     },
     {
       "date": "2027-01-13",
@@ -47,7 +47,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-17&to=2027-03-17"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-18&to=2027-03-18"
     },
     {
       "date": "2027-01-14",
@@ -59,7 +59,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-17&to=2027-03-17"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-18&to=2027-03-18"
     },
     {
       "date": "2027-01-22",
@@ -107,7 +107,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-17&to=2027-03-17"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-18&to=2027-03-18"
     },
     {
       "date": "2027-02-11",
@@ -119,7 +119,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-17&to=2027-03-17"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-18&to=2027-03-18"
     },
     {
       "date": "2027-02-12",
@@ -131,7 +131,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-17&to=2027-03-17"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-18&to=2027-03-18"
     },
     {
       "date": "2027-03-05",
@@ -143,7 +143,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-17&to=2027-03-17"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-18&to=2027-03-18"
     },
     {
       "date": "2027-03-10",
@@ -155,7 +155,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-17&to=2027-03-17"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-18&to=2027-03-18"
     },
     {
       "date": "2027-03-12",
@@ -167,7 +167,7 @@
       "confirmed": true,
       "status": "公式日程",
       "sourceName": "XOOMAR 経済指標カレンダー（非公式・政府機関日程を集約）",
-      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-17&to=2027-03-17"
+      "sourceUrl": "https://xoomar.com/api/markets/calendar?from=2026-12-18&to=2027-03-18"
     },
     {
       "date": "2027-03-16",
@@ -180,6 +180,30 @@
       "status": "公式日程",
       "sourceName": "Federal Reserve FOMC Calendar",
       "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "date": "2027-03-18",
+      "timeJst": "03:00",
+      "market": "米国",
+      "name": "FOMC政策金利・声明発表",
+      "detail": "声明発表は通常、米東部時間14:00。記者会見は通常14:30（日本時間は季節により変動）。公式発表で最終確認。",
+      "importance": "最重要",
+      "confirmed": true,
+      "status": "公式日程",
+      "sourceName": "Federal Reserve FOMC Calendar",
+      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "date": "2027-03-18",
+      "timeJst": "時刻未定",
+      "market": "日本",
+      "name": "日銀金融政策決定会合",
+      "detail": "日銀の金融政策決定内容を確認。",
+      "importance": "最重要",
+      "confirmed": true,
+      "status": "公式日程",
+      "sourceName": "日本銀行 金融政策決定会合日程（公式ページ自動取得）",
+      "sourceUrl": "https://www.boj.or.jp/mopo/mpmsche_minu/"
     }
   ],
   "earnings": [
@@ -952,5 +976,5 @@
       "sourceUrl": "https://investor.visa.com/"
     }
   ],
-  "earningsUpdatedAt": "2026-12-17 10:56 JST"
+  "earningsUpdatedAt": "2026-12-18 09:13 JST"
 }
